@@ -1,0 +1,18 @@
+@import "tailwindcss";
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+}
+
+*{
+  margin: 0%;
+
+}
+html,
+body{
+  height: 100vh;
+  
+}
+#root{
+  height: 100%;
+}
